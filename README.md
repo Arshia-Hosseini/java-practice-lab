@@ -11,7 +11,11 @@
   </a>
 </p>
 
-I’m Arshia, and this is where I practice Java. Each exercise lives in its own file with a `main` method and sample inputs.
+<p align="center">
+  I solve LeetCode and Exercism challenges to sharpen my coding skills,
+  explore data structures, and practice breaking problems into smaller steps.
+  My solutions here are written in Java.
+</p>
 
 ## ✅ Solved questions
 
