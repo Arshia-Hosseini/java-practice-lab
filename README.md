@@ -17,17 +17,7 @@
   My solutions here are written in Java.
 </p>
 
-## ✅ Solved questions
 
-| Platform | Question |
-|---|---|
-| LeetCode | [Merge Strings Alternately](src/LeetCode75ProblemsPack/MergeAlternately.java) |
-| LeetCode | [Kids With the Greatest Number of Candies](src/LeetCode75ProblemsPack/kidsWithCandies.java) |
-| LeetCode | [Can Place Flowers](src/LeetCode75ProblemsPack/CanPlaceFlowers.java) |
-| LeetCode | [Reverse Vowels of a String](src/LeetCode75ProblemsPack/reverseVowels.java) |
-| LeetCode | [Move Zeroes](src/LeetCode75ProblemsPack/MoveZeroes.java) |
-| Exercism | [Captain’s Log](src/Exercism/CaptainsLog.java) |
-| Exercism | [Nullability](src/Exercism/Nullability.java) |
 
 ## 🏃 Press run
 
